@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datasets and extracted data
+BSDS500/
+BSDS500-master/
+BSDS500_Extracted/
+BSDS500_extracted/
+BSDS500_Extracted_Data/
+*.zip
+
+# Generated outputs
+report_data_full.csv
+color_space_results.csv
+chart_*.png
+figure_*.png
+visual_*.png
+gpu_color_space_demo_full.png
+final_demo_output.mp4
+report_frame_*.png
+
+# OS/editor
+.DS_Store
+Thumbs.db
